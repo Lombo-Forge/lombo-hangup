@@ -75,7 +75,7 @@ Everything is an environment variable, listed with defaults in [.env.example](.e
 ## What is not verified
 
 Run against a throwaway Jellyfin 12.4.0 with a fake M3U channel and API players. On the server in use it has only run in dry
-run: over 72 hours it checked about 860 times and never found a stuck stream, so it has never closed one there.
+run: over 72 hours it checked about 860 times and never found a stuck stream, so it has never closed one there. Since 2026-12-01 it runs there for real (not dry run); it has not closed a stream yet.
 
 - A real stuck stream closing, with a real TV app or a tuner card.
 - Jellyfin versions other than 12.4.0.
