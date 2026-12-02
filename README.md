@@ -29,6 +29,7 @@ would close one viewer of stream 143b9c88da9c5d0b518fb0b3b57f294b (1 viewer(s) c
 - [Install in a minute](#install-in-a-minute)
 - [Commands](#commands)
 - [Settings](#settings)
+- [What is not verified](#what-is-not-verified)
 - [Contributing and licence](#contributing-and-licence)
 
 ## How it decides
@@ -70,6 +71,14 @@ It starts in dry-run mode and closes nothing. Set `LOMBO_HANGUP_DRY_RUN=false` w
 ## Settings
 
 Everything is an environment variable, listed with defaults in [.env.example](.env.example). A Jellyfin API key has full control of the server, so keep `.env` private.
+
+## What is not verified
+
+Run against a throwaway Jellyfin 12.4.0 with a fake M3U channel and API players. On the server in use it has only run in dry
+run: over 72 hours it checked about 860 times and never found a stuck stream, so it has never closed one there.
+
+- A real stuck stream closing, with a real TV app or a tuner card.
+- Jellyfin versions other than 12.4.0.
 
 ## Contributing and licence
 
