@@ -82,7 +82,7 @@ keeps the old behaviour. Something that has to go is named in the release notes 
 - **Tested on:** the author's server since December 2026 (Jellyfin 12.4.0). Over about 860 checks in its first 72 hours
   it found no stuck stream, so it has not needed to close one there. Closing a stream was checked on a throwaway
   Jellyfin 12.4.0 with a fake M3U channel and API players.
-- Not yet tried: a real stuck stream from a TV app or a tuner card, and Jellyfin versions other than 12.4.0.
+- Not tried: a real stuck stream from a TV app or a tuner card, and Jellyfin versions other than 12.4.0.
 
 ## Go further
 
