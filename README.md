@@ -29,6 +29,7 @@ would close one viewer of stream 143b9c88da9c5d0b518fb0b3b57f294b (1 viewer(s) c
 - [Install in a minute](#install-in-a-minute)
 - [Commands](#commands)
 - [Settings](#settings)
+- [What stays the same in 1.x](#what-stays-the-same-in-1x)
 - [What is not verified](#what-is-not-verified)
 - [Contributing and licence](#contributing-and-licence)
 
@@ -71,6 +72,11 @@ It starts in dry-run mode and closes nothing. Set `LOMBO_HANGUP_DRY_RUN=false` w
 ## Settings
 
 Everything is an environment variable, listed with defaults in [.env.example](.env.example). A Jellyfin API key has full control of the server, so keep `.env` private.
+
+## What stays the same in 1.x
+
+The command names and their options, the `LOMBO_HANGUP_*` setting names and what they mean will not change in 1.x. New commands, settings and fields can be added, and a new setting has a default that
+keeps the old behaviour. Something that has to go is named in the release notes of the release before it is removed.
 
 ## What is not verified
 
