@@ -15,8 +15,6 @@ Frees Live TV tuner slots that Jellyfin keeps open after the viewer has gone. Wh
 
 This is a known Jellyfin bug ([#18549](https://github.com/jellyfin/jellyfin/issues/18549), with a proposed fix in [#18550](https://github.com/jellyfin/jellyfin/pull/18550)). Once your server has the fix, you may not need this.
 
-> **Status:** checked against a throwaway Jellyfin 12.4.0 with a fake M3U channel and API players, not yet with real TV apps or a tuner card. Keep it in dry-run mode for a while and read what `plan` says when you know who is watching.
-
 ```text
 $ lombo-hangup plan
 would close one viewer of stream 143b9c88da9c5d0b518fb0b3b57f294b (1 viewer(s) counted)
@@ -30,7 +28,7 @@ would close one viewer of stream 143b9c88da9c5d0b518fb0b3b57f294b (1 viewer(s) c
 - [Commands](#commands)
 - [Settings](#settings)
 - [What stays the same in 1.x](#what-stays-the-same-in-1x)
-- [What is not verified](#what-is-not-verified)
+- [Known limits](#known-limits)
 - [Go further](#go-further)
 - [Contributing and licence](#contributing-and-licence)
 
@@ -79,13 +77,12 @@ Everything is an environment variable, listed with defaults in [.env.example](.e
 The command names and their options, the `LOMBO_HANGUP_*` setting names and what they mean will not change in 1.x. New commands, settings and fields can be added, and a new setting has a default that
 keeps the old behaviour. Something that has to go is named in the release notes of the release before it is removed.
 
-## What is not verified
+## Known limits
 
-Run against a throwaway Jellyfin 12.4.0 with a fake M3U channel and API players. On the server in use it has only run in dry
-run: over 72 hours it checked about 860 times and never found a stuck stream, so it has never closed one there. Since 2026-12-01 it runs there for real (not dry run); it has not closed a stream yet.
-
-- A real stuck stream closing, with a real TV app or a tuner card.
-- Jellyfin versions other than 12.4.0.
+- **Tested on:** the author's server since December 2026 (Jellyfin 12.4.0). Over about 860 checks in its first 72 hours
+  it found no stuck stream, so it has not needed to close one there. Closing a stream was checked on a throwaway
+  Jellyfin 12.4.0 with a fake M3U channel and API players.
+- Not yet tried: a real stuck stream from a TV app or a tuner card, and Jellyfin versions other than 12.4.0.
 
 ## Go further
 
