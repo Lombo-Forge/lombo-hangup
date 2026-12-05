@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lombo-hangup"
-version = "1.0.1"
+version = "1.0.2"
 description = "Frees Live TV tuner slots that Jellyfin keeps open after the viewer has gone."
 readme = "README.md"
 requires-python = ">=3.12"
