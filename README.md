@@ -31,6 +31,7 @@ would close one viewer of stream 143b9c88da9c5d0b518fb0b3b57f294b (1 viewer(s) c
 - [Settings](#settings)
 - [What stays the same in 1.x](#what-stays-the-same-in-1x)
 - [What is not verified](#what-is-not-verified)
+- [Go further](#go-further)
 - [Contributing and licence](#contributing-and-licence)
 
 ## How it decides
@@ -85,6 +86,16 @@ run: over 72 hours it checked about 860 times and never found a stuck stream, so
 
 - A real stuck stream closing, with a real TV app or a tuner card.
 - Jellyfin versions other than 12.4.0.
+
+## Go further
+
+The quick start above is the whole app; nothing here is needed to use it. When you want more:
+
+- **Tune it:** every setting is in [Settings](#settings) and [.env.example](.env.example).
+- **Change what it does:** open this repository in a coding agent and ask for the change; its `adapt` skill
+  (`.claude/skills/adapt/`) keeps the safety checks in place. How the code is laid out: [docs/architecture.md](docs/architecture.md).
+- **Wire it into a whole server**, next to the other Lombo-Forge apps, the way the author's is:
+  [the map](https://github.com/Lombo-Forge/lombo/blob/main/docs/integrate.md).
 
 ## Contributing and licence
 
